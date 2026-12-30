@@ -1,0 +1,60 @@
+BITÁCORA VEHICULAR 1.4.0
+Actualización del sitio GitHub Pages existente
+===============================================
+
+ANTES DE ACTUALIZAR
+1. Abrí la versión anterior en tu iPhone y exportá un respaldo JSON.
+2. Conservá ese archivo en Archivos/iCloud u otra ubicación segura.
+3. Descomprimí este ZIP. Subí los archivos de la raíz a la raíz del MISMO
+   repositorio bit-cora-crv, reemplazando los existentes. No pongas los
+   archivos dentro de otra carpeta. No hace falta subir este LEEME.
+4. Esperá a que GitHub Pages publique el cambio. Abrí la app instalada
+   con conexión, cerrala y volvé a abrirla hasta ver v1.4 en Inicio.
+5. Comprobá que se ven los registros anteriores antes de comenzar un viaje.
+   Si no aparecen, importá el respaldo desde Más > Respaldo.
+6. Verificá que indique Offline listo. Probá abrirla sin conexión estando
+   detenido antes de confiar en ella durante un viaje.
+
+La versión anterior usa crv-bitacora-v1. La 1.4 migra esa información
+a un nuevo almacenamiento sin modificar el original. No alternes
+versiones una vez que empieces a registrar datos nuevos; no se sincronizan.
+
+USO
+- Inicio: seleccioná vehículo y comenzá un viaje o registrá uso diario.
+- Cada carga: odómetro, litros, importe o precio por litro, tanque lleno
+  o parcial. País, bandera y producto pueden cambiar en cada carga.
+- Si ya salís con tanque lleno, marcá Ya lleno al iniciar (0 L comprados).
+  Si lo vas a llenar, elegí Voy a llenar y anotá solo los litros agregados.
+  Si no lo llenás, elegí Sin registrar. La medición empieza en un llenado.
+- Para medir todo el viaje, registrá tanque lleno inicial y final en los
+  odómetros respectivos. Se suman cargas parciales intermedias. El
+  desembolso inicial no integra los litros consumidos.
+- Vehículos > Ver > Calibración: distancia y velocidad por separado,
+  con la posibilidad de aplicar al viaje activo o solo a los futuros.
+- Ubicación: la app solicita GPS al abrir una carga. Es opcional.
+  Escribí la estación manualmente o usá Buscar cerca, estando detenido.
+  Más > Configuración permite activar búsqueda automática al reconectar.
+  Esta envía coordenadas originales al servicio Overpass privado.coffee
+  (OpenStreetMap); la cobertura, exactitud y disponibilidad no se garantizan.
+  Revisá/confirmá sugerencias. El precio siempre es el pagado por vos.
+  Datos de estaciones: © OpenStreetMap contributors, licencia ODbL,
+  https://www.openstreetmap.org/copyright. No se consultan precios en vivo.
+- Si la pantalla disponible no alcanza, se ofrecen páginas Continuar/Atrás.
+  El teclado cambia el espacio visible: probalo en tu iPhone real.
+- Registro y cálculos esenciales no requieren conexión tras instalarse.
+  La ubicación GPS puede no estar disponible sin conexión o permiso.
+- Mantenimiento: recordatorios visibles al abrir la app; no notificaciones
+  del sistema en segundo plano. Configurá intervalos según el manual.
+- Presupuestos por tramos, sin conversiones de moneda.
+- Respaldo JSON y exportación CSV. El almacenamiento es solo local,
+  no se sincroniza automáticamente y puede perderse si borrás datos.
+- La versión está destinada a combustibles líquidos medidos en litros.
+  No está implementado el cálculo para eléctricos ni GNC por m3.
+
+VALIDACIÓN
+Se ejecutaron pruebas locales de sintaxis JS, migración, render de
+pantallas con DOM simulado, litros/consumos, factores, monedas,
+presupuesto y mantenimiento. No se pudo iniciar el navegador gráfico
+de este entorno; no se verificó la interfaz en Safari/iPhone real,
+ni el GPS/Overpass en vivo ni el modo avión físico. Confirmá estos
+puntos en el dispositivo antes de depender de ellos.
